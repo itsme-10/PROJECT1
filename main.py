@@ -19,7 +19,7 @@ file_name = f"orders/orders_{datetime.now().strftime('%Y%m%d_%H%M%S')}.json"
 
 # Upload to S3
 s3.put_object(
-    Bucket="charan-retail-raw-data",
+    Bucket="charan-retail-archive-data",
     Key=file_name,
     Body=json.dumps(data),
     ContentType="application/json"
